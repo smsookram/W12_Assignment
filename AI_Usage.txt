@@ -1,0 +1,11 @@
+# AI Usage Disclosure
+
+AI tools were used in a limited capacity during the development of this project.
+
+Specifically, AI assistance was used for:
+- Guidance on FastAPI project structure and folder organization
+- Clarification of FastAPI routing and schema validation concepts
+- Debugging error messages and understanding framework-related issues
+- Verifying best practices for API versioning and setup
+
+All code was reviewed, edited, and integrated by the author, and final implementation decisions were made independently. No AI tools were used to generate final answers for assessments without review or modification.
